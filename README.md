@@ -5,7 +5,8 @@ This repository contains my official language proficiency results, academic achi
 ---
 
 ## Language Proficiency
-* **English (EF SET & British Council):** [View Certificate](./ef_set_2025.pdf) / [View Result](./british_council_2025.pdf)
+* **English (EF SET):** [View Certificate](./ef_set_2025.pdf)
+* **English (British Council):** [View Result](./british_council_2025.pdf)
 * **Elocution & Public Speaking:** [View Certificate](./elocution_2025.pdf)
 
 ---
