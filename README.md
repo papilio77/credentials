@@ -1,4 +1,3 @@
-# Certifications & Academic Credentials
 
 This repository contains my official professional training certificates, language proficiency results and former academic achievements.
 
