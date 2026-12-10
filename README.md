@@ -9,9 +9,9 @@ This repository contains my official technical certifications, language proficie
 ---
 
 ## Language Proficiencies
-* **English (EF SET December 2026):** [View Certificate](./ef_set_2026.pdf)
-* **English (EF SET August 2025):** [View Certificate](./ef_set_2025.pdf)
-* **English (British Council August 2025):** [View Result](./british_council_2025.pdf)
+* **English (EF SET 2026 Dec):** [View Certificate](./ef_set_2026.pdf)
+* **English (EF SET 2025 Aug):** [View Certificate](./ef_set_2025.pdf)
+* **English (British Council 2025 Aug):** [View Result](./british_council_2025.pdf)
 * **Elocution & Public Speaking:** [View Certificate](./elocution_2025.pdf)
 
 ---
