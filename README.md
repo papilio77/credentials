@@ -5,6 +5,8 @@ This repository contains my official technical certifications, language proficie
 
 ## Data Analytics, BI & Spreadsheet Modeling
 * **Google Data Analytics Professional Certificate:** [View Certificate](./google_data_2026.pdf)
+* **Excel Skills for Business: Intermediate I** [View Certificate](./macquarie_excel_2_2026.pdf)
+* **Excel Skills for Business: Essentials** [View Certificate](./macquarie_excel_1_2026.pdf)
 
 ---
 
